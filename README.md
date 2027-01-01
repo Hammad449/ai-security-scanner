@@ -19,7 +19,7 @@ A command-line tool that uses Google's Gemini API to statically analyze a source
 
 1. Clone the repository:
    ```bash
-   git clone <your-repo-url>
+   git clone "https://github.com/Hammad449/ai-security-scanner.git"
    cd ai-security-scanner
    ```
 
